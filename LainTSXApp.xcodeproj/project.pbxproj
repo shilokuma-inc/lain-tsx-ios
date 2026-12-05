@@ -16,6 +16,7 @@
 		4FD1EFD42BE2D3AF000811F4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4FD1EFD32BE2D3AF000811F4 /* Preview Assets.xcassets */; };
 		79541BCF1F63716B39AB59C4 /* WebGameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F90A2E4ABED4EC0CE4BA5D /* WebGameController.swift */; };
 		9908616BCEFCE19257FC60CE /* AppCopyrightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538BCFED4C3B18623B27C5B0 /* AppCopyrightTests.swift */; };
+		E5B3A94C9A87780E41312B1A /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 0DF9F172E71D7A402CB50E22 /* LICENSE */; };
 		FCDB0F9278E512387B68B40E /* ControllerOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE1DC448DDFD9011872CCB8B /* ControllerOverlay.swift */; };
 /* End PBXBuildFile section */
 
@@ -30,6 +31,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0DF9F172E71D7A402CB50E22 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		4FD1EFC82BE2D3AE000811F4 /* LainTSXApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LainTSXApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4FD1EFCB2BE2D3AE000811F4 /* LainTSXApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LainTSXApp.swift; sourceTree = "<group>"; };
 		4FD1EFCD2BE2D3AE000811F4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -110,6 +112,7 @@
 			isa = PBXGroup;
 			children = (
 				538BCFED4C3B18623B27C5B0 /* AppCopyrightTests.swift */,
+				0DF9F172E71D7A402CB50E22 /* LICENSE */,
 			);
 			name = LainTSXAppTests;
 			path = LainTSXAppTests;
@@ -205,6 +208,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E5B3A94C9A87780E41312B1A /* LICENSE in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

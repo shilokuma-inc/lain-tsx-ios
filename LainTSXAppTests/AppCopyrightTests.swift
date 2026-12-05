@@ -13,10 +13,10 @@ final class AppCopyrightTests: XCTestCase {
 
     /// 表示の年と名義が `LICENSE` の 1 行目と食い違わないことを確かめる。
     func testNoticeMatchesLicense() throws {
-        let licenseURL = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent()
-            .deletingLastPathComponent()
-            .appendingPathComponent("LICENSE")
+        // 実機でも読めるよう、リポジトリ直下の LICENSE をテストバンドルのリソースに入れて読む
+        let licenseURL = try XCTUnwrap(
+            Bundle(for: Self.self).url(forResource: "LICENSE", withExtension: nil)
+        )
         let license = try String(contentsOf: licenseURL, encoding: .utf8)
         let firstLine = try XCTUnwrap(license.split(separator: "\n").first)
 
