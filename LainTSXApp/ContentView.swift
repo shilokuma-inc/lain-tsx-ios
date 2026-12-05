@@ -12,6 +12,7 @@ struct ContentView: View {
 
     @StateObject private var controller = WebGameController()
     @State private var isControllerVisible = true
+    @State private var isAboutPresented = false
 
     var body: some View {
         ZStack {
@@ -34,6 +35,9 @@ struct ContentView: View {
             }
 
             toggleButton
+        }
+        .sheet(isPresented: $isAboutPresented) {
+            AboutView()
         }
         .statusBarHidden()
         .persistentSystemOverlays(.hidden)
@@ -74,8 +78,9 @@ struct ContentView: View {
 
     private var toggleButton: some View {
         VStack {
-            HStack {
+            HStack(spacing: 12) {
                 Spacer()
+                aboutButton
                 Button {
                     if isControllerVisible {
                         controller.releaseAll()
@@ -96,6 +101,23 @@ struct ContentView: View {
         }
         .padding(.horizontal, 20)
         .padding(.top, 8)
+    }
+
+    /// 「このアプリについて」（著作権表示）を開くボタン。
+    private var aboutButton: some View {
+        Button {
+            // シートの表示中はゲームにキー入力が届かないため、押しっぱなしの状態を解除しておく
+            controller.releaseAll()
+            isAboutPresented = true
+        } label: {
+            Image(systemName: "info")
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(ControllerStyle.line)
+                .frame(width: 38, height: 38)
+                .background(ControllerStyle.background(isPressed: false, in: Circle()))
+        }
+        .accessibilityLabel("このアプリについて")
+        .accessibilityIdentifier("about_button")
     }
 }
 
